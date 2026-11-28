@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "impresi-na-medida - Plantilla Studio",
-  "short_name": "Plantilla Studio",
+  "name": "impresi-na-medida",
+  "short_name": "IPM",
   "description": "Estudio de diseño e impresión a medida en milímetros para etiquetas, tarjetas e insertos.",
   "start_url": "./index.html",
   "scope": "./",
